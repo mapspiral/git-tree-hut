@@ -1,0 +1,31 @@
+# Rust / Tauri
+target/
+src-tauri/target/
+
+# Node / pnpm
+node_modules/
+dist/
+.pnpm-store/
+
+# Build outputs
+*.dmg
+*.deb
+*.AppImage
+*.rpm
+*.tar.gz
+bundle/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OpenCode session data (not config)
+.opencode/sessions/

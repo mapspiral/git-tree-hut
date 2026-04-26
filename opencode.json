@@ -1,0 +1,39 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "AGENTS.md",
+    "docs/specs/*.md"
+  ],
+  "permission": {
+    "bash": {
+      "*": "ask",
+      "cargo check*": "allow",
+      "cargo build*": "allow",
+      "cargo test*": "allow",
+      "cargo fmt*": "allow",
+      "cargo clippy*": "allow",
+      "cargo metadata*": "allow",
+      "pnpm *": "allow",
+      "git status": "allow",
+      "git log*": "allow",
+      "git diff*": "allow",
+      "git tag*": "ask",
+      "git push*": "ask",
+      "gh issue*": "allow",
+      "gh label*": "allow",
+      "gh run*": "allow",
+      "gh pr*": "allow",
+      "gh release*": "ask"
+    },
+    "edit": "allow",
+    "webfetch": "allow"
+  },
+  "watcher": {
+    "ignore": [
+      "target/**",
+      "node_modules/**",
+      "dist/**",
+      ".git/**"
+    ]
+  }
+}
